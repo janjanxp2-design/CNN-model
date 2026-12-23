@@ -1,4 +1,3 @@
-[README_Flower_CNN.md](https://github.com/user-attachments/files/35973610/README_Flower_CNN.md)
 # CNN-model
 This is my first Cnn project
 # Flower Classification Using CNN
@@ -178,3 +177,7 @@ The dataset and trained model are not included in this structure. Add them separ
 ## Conclusion
 
 This project demonstrates how a CNN can learn visual patterns from flower images and classify them into five categories. It includes dataset loading, preprocessing, data cleaning, augmentation, model training, evaluation, and prediction.
+
+## Author 
+
+Muhammad Sohail
